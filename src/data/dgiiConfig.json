@@ -1,0 +1,50 @@
+{
+  "resolution": "Resolución DGII 2022",
+  "country": "República Dominicana",
+  "currency": "DOP",
+  "currencySymbol": "RD$",
+  "tssConfig": {
+    "afpRate": 0.0287,
+    "sfsRate": 0.0304,
+    "maxSalaryAfpMonthly": 352155.00,
+    "maxSalarySfsMonthly": 176077.50
+  },
+  "taxBrackets": [
+    {
+      "id": "bracket_1",
+      "name": "Escala 1 - Exento",
+      "min": 0,
+      "max": 416220.00,
+      "rate": 0,
+      "fixedTax": 0,
+      "description": "Rentas hasta RD$ 416,220.00 están exentas de ISR."
+    },
+    {
+      "id": "bracket_2",
+      "name": "Escala 2 - 15%",
+      "min": 416220.01,
+      "max": 624329.00,
+      "rate": 0.15,
+      "fixedTax": 0,
+      "description": "15% del excedente de RD$ 416,220.01."
+    },
+    {
+      "id": "bracket_3",
+      "name": "Escala 3 - 20%",
+      "min": 624329.01,
+      "max": 867123.00,
+      "rate": 0.20,
+      "fixedTax": 31216.00,
+      "description": "RD$ 31,216.00 más el 20% del excedente de RD$ 624,329.01."
+    },
+    {
+      "id": "bracket_4",
+      "name": "Escala 4 - 25%",
+      "min": 867123.01,
+      "max": null,
+      "rate": 0.25,
+      "fixedTax": 79776.00,
+      "description": "RD$ 79,776.00 más el 25% del excedente de RD$ 867,123.01."
+    }
+  ]
+}
