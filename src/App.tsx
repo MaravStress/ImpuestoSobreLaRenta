@@ -22,7 +22,7 @@ export const App: React.FC = () => {
           Calculadora de Impuesto Sobre la Renta (ISR) DGII 2022 • <strong>Grupo 2</strong>
         </p>
         <p style={{ fontSize: '0.75rem', marginTop: '0.25rem', color: 'var(--text-subtle)' }}>
-          Eliam Paredes A00111856 • Steven Nivar A00121646 • Angel Diaz A00117178
+          Eliam Paredes • Steven Nivar • Angel Diaz
         </p>
       </footer>
 
